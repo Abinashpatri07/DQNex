@@ -65,7 +65,7 @@ const AdvHero = () => {
             </span>
           </h1>
 
-          <p className="mx-auto mb-10 max-w-[750px] text-[14px] leading-relaxed text-[#c8d1dc]">
+          <p className="mx-auto mb-10 max-w-[760px] text-[17px] leading-[1.45] text-[#c8d1dc]">
             We help leaders align product, people, process and technology to create clearer decisions, stronger delivery and measurable business outcomes.
           </p>
 

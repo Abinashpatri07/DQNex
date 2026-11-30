@@ -53,7 +53,7 @@ const MfgExpertise = () => {
               <span className="bg-gradient-to-r from-blue-500 via-purple-400 to-orange-400 bg-clip-text text-transparent">Manufacturing</span>
             </h2>
 
-            <p className="max-w-[600px] text-[14px] leading-[1.6] text-white/85">
+            <p className="max-w-[640px] text-[17px] leading-[1.45] text-white/85">
               We help manufacturing businesses modernize operations, streamline
               production, improve product quality and build resilient supply
               chains with innovative digital solutions.

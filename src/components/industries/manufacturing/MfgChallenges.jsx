@@ -60,7 +60,7 @@ const MfgChallenges = () => {
                 Challenges <span className="bg-gradient-to-r from-blue-500 via-purple-400 to-orange-400 bg-clip-text text-transparent">We Solve</span>
               </h2>
 
-              <p className="max-w-[420px] text-[14px] leading-[1.45] text-white/90">
+              <p className="max-w-[460px] text-[17px] leading-[1.45] text-white/90">
                 Manufacturing businesses face increasing pressure to improve
                 efficiency, maintain quality and respond faster to market
                 demands. We help you overcome these challenges with innovative

@@ -24,7 +24,7 @@ const ComingSoon = ({ title }) => {
           </span>
         </h1>
 
-        <p className="mt-5 max-w-[520px] text-[14px] leading-relaxed text-[#c8d1dc]">
+        <p className="mt-5 max-w-[560px] text-[17px] leading-[1.45] text-[#c8d1dc]">
           We&apos;re currently building this page to bring you a better experience.
           In the meantime, feel free to explore our solutions or reach out to our
           team directly.

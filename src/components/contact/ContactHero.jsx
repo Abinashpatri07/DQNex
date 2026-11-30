@@ -39,7 +39,7 @@ const ContactHero = () => {
             <span className="bg-gradient-to-r from-blue-500 via-purple-400 to-orange-400 bg-clip-text text-transparent">Together</span>
           </h1>
 
-          <p className="mb-12 max-w-[470px] text-[14px] leading-[1.6] text-white/90 [text-shadow:0_1px_8px_rgba(5,13,28,0.9)]">
+          <p className="mb-12 max-w-[520px] text-[17px] leading-[1.45] text-white/90 [text-shadow:0_1px_8px_rgba(5,13,28,0.9)]">
             Have a project in mind or want to explore how DQNeX can help your
             business? Share your requirements and our team will get back to
             you shortly.

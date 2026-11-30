@@ -181,7 +181,7 @@ const HeroSection = () => {
       className="relative flex min-h-[82vh] w-full flex-col items-center justify-start overflow-hidden pb-10 pt-[120px] font-sans md:pt-[130px]"
       style={{
         background:
-          "radial-gradient(ellipse 95% 75% at 50% 45%, #1e3052 0%, #121e36 42%, #0a1322 75%, transparent 100%)",
+          "radial-gradient(ellipse 95% 75% at 50% 45%, var(--dq-hero-glow, #1e3052) 0%, var(--dq-hero-mid, #121e36) 42%, var(--dq-hero-edge, #0a1322) 75%, transparent 100%)",
       }}
     >
       {/* Dynamic Keyframe Style */}
@@ -210,8 +210,14 @@ const HeroSection = () => {
       `}</style>
 
       {/* Ambient background glows */}
-      <div className="pointer-events-none absolute left-1/4 top-1/4 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-blue-500/10 blur-[140px]" />
-      <div className="pointer-events-none absolute right-1/4 top-2/3 h-[450px] w-[450px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-indigo-500/12 blur-[160px]" />
+      <div
+        className="pointer-events-none absolute left-1/4 top-1/4 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full opacity-20 blur-[140px]"
+        style={{ backgroundColor: "var(--dq-accent, #3b6fb5)" }}
+      />
+      <div
+        className="pointer-events-none absolute right-1/4 top-2/3 h-[450px] w-[450px] -translate-x-1/2 -translate-y-1/2 rounded-full opacity-20 blur-[160px]"
+        style={{ backgroundColor: "var(--dq-accent, #3b6fb5)" }}
+      />
 
       {/* ════════════════════════════════════════════
           TOP SECTION: Centered Text & Actions (Original exact sizing)
@@ -227,7 +233,7 @@ const HeroSection = () => {
         </h1>
 
         {/* Description */}
-        <p className="mx-auto mb-10 max-w-[650px] text-[14px] leading-relaxed text-[#c8d1dc]">
+        <p className="mx-auto mb-10 max-w-[680px] text-[17px] leading-[1.45] text-[#c8d1dc]">
           We combine strategy, technology, and design to help businesses solve
           complex challenges and move forward with confidence.
         </p>

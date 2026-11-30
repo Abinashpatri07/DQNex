@@ -31,7 +31,7 @@ const PaymentCTA = () => {
             <span className="bg-gradient-to-r from-blue-500 via-purple-400 to-orange-400 bg-clip-text text-transparent">Payment Solution?</span>
           </h2>
 
-          <p className="mb-12 max-w-[360px] text-[13px] leading-[1.6] text-white/90 [text-shadow:0_1px_8px_rgba(5,13,28,0.9)]">
+          <p className="mb-12 max-w-[360px] text-[17px] leading-[1.45] leading-[1.6] text-white/90 [text-shadow:0_1px_8px_rgba(5,13,28,0.9)]">
             Let's discuss how DQNex can help you design, build, and scale your
             payment platform with the right technology and strategy.
           </p>

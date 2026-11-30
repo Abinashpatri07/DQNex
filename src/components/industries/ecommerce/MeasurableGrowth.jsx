@@ -74,7 +74,7 @@ const MeasurableGrowth = () => {
                 <span className="bg-gradient-to-r from-blue-500 via-purple-400 to-orange-400 bg-clip-text text-transparent">Measurable Growth</span>
               </h2>
 
-              <p className="mb-14 max-w-[360px] text-[13px] leading-[1.6] text-white/90 [text-shadow:0_1px_8px_rgba(5,13,28,0.9)]">
+              <p className="mb-14 max-w-[360px] text-[17px] leading-[1.45] leading-[1.6] text-white/90 [text-shadow:0_1px_8px_rgba(5,13,28,0.9)]">
                 We combine strategy, technology, and AI to create seamless,
                 scalable, and profitable e-commerce experiences.
               </p>

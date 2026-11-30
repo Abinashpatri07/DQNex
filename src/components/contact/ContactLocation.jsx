@@ -24,7 +24,7 @@ const ContactLocation = () => {
             </span>
           </h2>
 
-          <p className="mb-5 max-w-[400px] text-[13px] leading-[1.35] text-white/90">
+          <p className="mb-5 max-w-[420px] text-[17px] leading-[1.45] text-white/90">
             We'd love to meet you in person. Our office is located in the heart
             of the city, easily accessible and well connected.
           </p>

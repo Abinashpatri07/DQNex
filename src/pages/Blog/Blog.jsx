@@ -307,7 +307,7 @@ const Blog = () => {
             </span>
           </h1>
 
-          <p className="mt-4 max-w-[620px] text-[14px] leading-relaxed text-[#c8d1dc] md:text-[15px]">
+          <p className="mt-4 max-w-[660px] text-[17px] leading-[1.45] text-[#c8d1dc]">
             Deep dives, engineering playbooks, and industry perspectives from the
             DQNeX team across AI, ERP, commerce, payments, and enterprise
             systems.

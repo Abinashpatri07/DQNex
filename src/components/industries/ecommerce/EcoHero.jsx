@@ -46,7 +46,7 @@ const EcommerceHero = () => {
               <span className="bg-gradient-to-r from-blue-500 via-purple-400 to-orange-400 bg-clip-text text-transparent">for Tomorrow</span>
             </h1>
 
-            <p className="mb-9 max-w-[500px] text-[14px] leading-[1.6] text-white [text-shadow:0_1px_8px_rgba(5,13,28,0.9)]">
+            <p className="mb-9 max-w-[500px] text-[17px] leading-[1.45] leading-[1.6] text-white [text-shadow:0_1px_8px_rgba(5,13,28,0.9)]">
               We build connected commerce experiences with AI, automation and
               data-driven solutions to help e-commerce businesses scale faster,
               engage more customers and drive long-term growth.

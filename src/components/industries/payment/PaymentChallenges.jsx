@@ -60,7 +60,7 @@ const PaymentChallenges = () => {
                 <span className="bg-gradient-to-r from-blue-500 via-purple-400 to-orange-400 bg-clip-text text-transparent">We Solve</span>
               </h2>
 
-              <p className="max-w-[360px] text-[14px] leading-[1.5] text-white/90">
+              <p className="max-w-[420px] text-[17px] leading-[1.45] text-white/90">
                 Businesses face multiple payment challenges that impact growth,
                 customer trust and revenue. We help you overcome them with
                 secure and scalable solutions.

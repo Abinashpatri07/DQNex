@@ -297,7 +297,7 @@ const ImpactConnect = () => {
             Technology &amp; Impact Connect.
           </span>
         </h2>
-        <p className="mx-auto max-w-[1000px] text-[15px] leading-[1.7] text-[#8a94a8]">
+        <p className="mx-auto max-w-[1000px] text-[17px] leading-[1.45] text-[#8a94a8]">
           We bring people, strategy, design, and technology together to turn
           complex challenges into meaningful business outcomes.
         </p>

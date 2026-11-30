@@ -57,7 +57,7 @@ const OptHero = () => {
               Stronger Tomorrow
             </span>
           </h1>
-          <p className="mx-auto mb-10 max-w-[700px] text-[14px] leading-relaxed text-[#c8d1dc]">
+          <p className="mx-auto mb-10 max-w-[740px] text-[17px] leading-[1.45] text-[#c8d1dc]">
             Keep your digital products reliable, secure and high performing with proactive support, managed services and quality assurance.
           </p>
 

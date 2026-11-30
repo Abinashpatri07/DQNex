@@ -93,7 +93,7 @@ const ErpHero = () => {
           </h1>
 
 
-          <p className="mb-9 max-w-[390px] text-[14px] leading-[1.6] text-white/90">
+          <p className="mb-9 max-w-[390px] text-[17px] leading-[1.45] leading-[1.6] text-white/90">
             A modern, end-to-end ERP platform built for manufacturers to
             streamline operations, improve efficiency, and drive growth — all in
             one place.

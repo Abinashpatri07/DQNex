@@ -93,7 +93,7 @@ const VnxFlow = () => {
           </span>
         </h2>
 
-        <p className="mx-auto mt-3 max-w-[640px] text-[13px] leading-relaxed text-white/90 md:text-[14px]">
+        <p className="mx-auto mt-3 max-w-[640px] text-[17px] leading-[1.45] leading-relaxed text-white/90 md:text-[14px]">
           A seamless verification process designed for HR teams, with full visibility at every stage.
         </p>
 

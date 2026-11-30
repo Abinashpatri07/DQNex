@@ -66,7 +66,7 @@ const EngHero = () => {
               Smarter Tomorrow
             </span>
           </h1>
-          <p className="mx-auto mb-10 max-w-[750px] text-[14px] leading-relaxed text-[#c8d1dc]">
+          <p className="mx-auto mb-10 max-w-[760px] text-[17px] leading-[1.45] text-[#c8d1dc]">
             From modern web and mobile applications to enterprise platforms and legacy modernization, we engineer robust, secure and future-ready solutions that drive business growth.
           </p>
 

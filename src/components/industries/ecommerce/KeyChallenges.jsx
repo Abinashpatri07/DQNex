@@ -53,7 +53,7 @@ const KeyChallenges = () => {
                 <span className="bg-gradient-to-r from-blue-500 via-purple-400 to-orange-400 bg-clip-text text-transparent">E-Commerce</span>
               </h2>
 
-              <p className="max-w-md text-[14px] leading-[1.6] text-white/90">
+              <p className="max-w-md text-[17px] leading-[1.45] text-white/90">
                 The e-commerce landscape is dynamic and highly competitive.
                 Businesses face multiple challenges that impact growth,
                 customer satisfaction, and profitability.

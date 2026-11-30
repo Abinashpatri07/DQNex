@@ -8,12 +8,29 @@ html {
   scroll-behavior: smooth;
 }
 
+:root {
+  --dq-bg-start: #061423;
+  --dq-bg-mid: #03101e;
+  --dq-bg-end: #102033;
+  --dq-header-bg: rgba(8, 18, 36, 0.72);
+  --dq-accent: #3b6fb5;
+  --dq-hero-glow: #1e3052;
+  --dq-hero-mid: #121e36;
+  --dq-hero-edge: #0a1322;
+}
+
 body {
   margin: 0;
   padding: 0;
 
-  background: linear-gradient(110deg, #061423 0%, #03101e 48%, #102033 100%);
+  background: linear-gradient(
+    110deg,
+    var(--dq-bg-start) 0%,
+    var(--dq-bg-mid) 48%,
+    var(--dq-bg-end) 100%
+  );
   background-attachment: fixed;
+  transition: background 0.35s ease;
   color: white;
 
   font-family: "Poppins", sans-serif;

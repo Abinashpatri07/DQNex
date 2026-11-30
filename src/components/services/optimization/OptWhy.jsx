@@ -25,7 +25,7 @@ const OptWhy = () => {
             </span>
           </h2>
 
-          <p className="text-[13px] text-[#c8d1dc] mb-10 max-w-[550px]">
+          <p className="text-[17px] leading-[1.45] text-[#c8d1dc] mb-10 max-w-[580px]">
             We help you reduce downtime, improve performance, control costs and ensure a secure, resilient digital environment so you can focus on growth.
           </p>
 

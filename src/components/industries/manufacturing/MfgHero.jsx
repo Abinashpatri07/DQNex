@@ -42,7 +42,7 @@ const MfgHero = () => {
             <span className="bg-gradient-to-r from-blue-500 via-purple-400 to-orange-400 bg-clip-text text-transparent">Built for the Future</span>
           </h1>
 
-          <p className="mb-9 max-w-[470px] text-[14px] leading-[1.6] text-white/90 [text-shadow:0_1px_8px_rgba(5,13,28,0.9)]">
+          <p className="mb-9 max-w-[520px] text-[17px] leading-[1.45] text-white/90 [text-shadow:0_1px_8px_rgba(5,13,28,0.9)]">
             Drive digital transformation across your manufacturing operations
             with automation, connected systems and intelligent supply chains
             for greater efficiency, quality and growth.

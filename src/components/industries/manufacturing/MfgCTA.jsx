@@ -30,7 +30,7 @@ const MfgCTA = () => {
             <span className="bg-gradient-to-r from-blue-500 via-purple-400 to-orange-400 bg-clip-text text-transparent">Manufacturing Operation?</span>
           </h2>
 
-          <p className="mb-14 max-w-[420px] text-[14px] leading-[1.35] text-white/90">
+          <p className="mb-14 max-w-[460px] text-[17px] leading-[1.45] text-white/90">
             Let's discuss how DQNeX can help you modernize your manufacturing
             operations with innovative and scalable solutions.
           </p>

@@ -1,5 +1,12 @@
 import React, { useState, useRef, useEffect } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
+import { Palette, Check, RotateCcw } from "lucide-react";
+import {
+  THEME_PRESETS,
+  buildCustomTheme,
+  getSavedTheme,
+  saveAndApplyTheme,
+} from "../utils/theme";
 
 import logo from "../assets/LOGO.png"; // file ka naam/extension/path adjust kar lena
 
@@ -187,10 +194,24 @@ const Header = () => {
   const [mobileServiceOpen, setMobileServiceOpen] = useState(false);
   const [mobilePlatformOpen, setMobilePlatformOpen] = useState(false);
   const [mobileIndustryOpen, setMobileIndustryOpen] = useState(false);
+  const [themeOpen, setThemeOpen] = useState(false);
+  const [activeTheme, setActiveTheme] = useState(() => getSavedTheme());
 
   const serviceRef = useRef(null);
   const platformRef = useRef(null);
   const industryRef = useRef(null);
+  const themeRef = useRef(null);
+
+  const handleSelectPreset = (preset) => {
+    setActiveTheme(preset);
+    saveAndApplyTheme(preset);
+  };
+
+  const handleCustomColor = (hex) => {
+    const custom = buildCustomTheme(hex);
+    setActiveTheme(custom);
+    saveAndApplyTheme(custom);
+  };
 
   /* Close dropdowns when clicking outside */
   useEffect(() => {
@@ -206,6 +227,10 @@ const Header = () => {
       if (industryRef.current && !industryRef.current.contains(e.target)) {
         setIndustryOpen(false);
       }
+
+      if (themeRef.current && !themeRef.current.contains(e.target)) {
+        setThemeOpen(false);
+      }
     };
 
     document.addEventListener("mousedown", handleClick);
@@ -219,12 +244,13 @@ const Header = () => {
     <header className="fixed inset-x-0 top-0 z-50 w-full">
       {/* ── HEADER BACKGROUND ── */}
       <div
+        style={{ backgroundColor: "var(--dq-header-bg, rgba(8,18,36,0.72))" }}
         className="
           relative h-[64px] w-full
-          bg-[rgba(8,18,36,0.72)]
           border-b border-white/[0.12]
           shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]
           backdrop-blur-[28px]
+          transition-colors duration-300
         "
       >
         <div className="relative mx-auto h-full w-full max-w-[1800px]">
@@ -538,31 +564,110 @@ const Header = () => {
             </div>
           </nav>
 
-          {/* ── CONTACT US BUTTON (desktop) ── */}
-          <Link
-            to="/contact#contact-form"
-            onClick={() => {
-              setServiceOpen(false);
-              setPlatformOpen(false);
-              setIndustryOpen(false);
-            }}
-            className="
-              absolute right-[40px] top-1/2 hidden
-              h-[44px] -translate-y-1/2 items-center gap-2.5
-              rounded-full
-              border border-[#8fb6ee]/30
-              bg-[linear-gradient(180deg,#4a7fc1_0%,#3366a8_100%)]
-              px-5 text-[14px] font-medium text-white
-              shadow-[0_6px_20px_rgba(59,109,176,0.35),inset_0_1px_0_rgba(190,215,255,0.35)]
-              transition-all duration-300
-              hover:brightness-110
-              lg:flex
-              xl:right-[82px] xl:h-[46px] xl:px-7 xl:text-[15px]
-            "
-          >
-            Contact Us
-            <ArrowRight className="h-4 w-4" />
-          </Link>
+          {/* ── RIGHT ACTIONS: THEME PICKER + CONTACT US (desktop) ── */}
+          <div className="absolute right-[40px] top-1/2 hidden -translate-y-1/2 items-center gap-3 lg:flex xl:right-[82px]">
+            {/* Theme Color Switcher */}
+            <div className="relative" ref={themeRef}>
+              <button
+                type="button"
+                aria-label="Change platform color theme"
+                title="Change Platform Color"
+                onClick={() => {
+                  setThemeOpen((prev) => !prev);
+                  setServiceOpen(false);
+                  setPlatformOpen(false);
+                  setIndustryOpen(false);
+                }}
+                className="flex h-[40px] items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-3 text-xs font-medium text-white/90 transition-all hover:border-white/30 hover:bg-white/10"
+              >
+                <Palette className="h-4 w-4 text-blue-300" />
+                <span
+                  className="h-3.5 w-3.5 rounded-full border border-white/40"
+                  style={{ backgroundColor: activeTheme.swatch }}
+                />
+              </button>
+
+              {themeOpen && (
+                <div className="absolute right-0 top-full z-50 mt-3 w-[236px] rounded-2xl border border-white/15 bg-[#091529]/95 p-4 text-white shadow-2xl backdrop-blur-xl">
+                  <div className="mb-3 flex items-center justify-between">
+                    <span className="text-xs font-semibold tracking-wide text-blue-200">
+                      Platform Color
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => handleSelectPreset(THEME_PRESETS[0])}
+                      className="inline-flex items-center gap-1 text-[11px] text-white/60 hover:text-white"
+                      title="Reset to default"
+                    >
+                      <RotateCcw className="h-3 w-3" /> Reset
+                    </button>
+                  </div>
+
+                  <div className="grid grid-cols-3 gap-2.5">
+                    {THEME_PRESETS.map((preset) => {
+                      const isSelected = activeTheme.id === preset.id;
+                      return (
+                        <button
+                          key={preset.id}
+                          type="button"
+                          onClick={() => handleSelectPreset(preset)}
+                          className={`flex flex-col items-center gap-1.5 rounded-xl border p-2 text-[10px] transition-all ${
+                            isSelected
+                              ? "border-white/50 bg-white/10 text-white"
+                              : "border-white/10 bg-white/[0.03] text-white/70 hover:border-white/25 hover:text-white"
+                          }`}
+                        >
+                          <span
+                            className="flex h-6 w-6 items-center justify-center rounded-full border border-white/30"
+                            style={{ backgroundColor: preset.swatch }}
+                          >
+                            {isSelected && <Check className="h-3.5 w-3.5 text-white" />}
+                          </span>
+                          <span className="truncate w-full text-center">
+                            {preset.name.split(" ")[0]}
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  <label className="mt-3 flex cursor-pointer items-center justify-between rounded-xl border border-white/10 bg-white/[0.04] px-3 py-2 text-xs text-white/80 hover:border-white/25">
+                    <span>Custom Color</span>
+                    <input
+                      type="color"
+                      value={activeTheme.swatch}
+                      onChange={(e) => handleCustomColor(e.target.value)}
+                      className="h-6 w-8 cursor-pointer rounded border-0 bg-transparent p-0"
+                    />
+                  </label>
+                </div>
+              )}
+            </div>
+
+            <Link
+              to="/contact#contact-form"
+              onClick={() => {
+                setServiceOpen(false);
+                setPlatformOpen(false);
+                setIndustryOpen(false);
+                setThemeOpen(false);
+              }}
+              className="
+                flex h-[44px] items-center gap-2.5
+                rounded-full
+                border border-[#8fb6ee]/30
+                bg-[linear-gradient(180deg,#4a7fc1_0%,#3366a8_100%)]
+                px-5 text-[14px] font-medium text-white
+                shadow-[0_6px_20px_rgba(59,109,176,0.35),inset_0_1px_0_rgba(190,215,255,0.35)]
+                transition-all duration-300
+                hover:brightness-110
+                xl:h-[46px] xl:px-7 xl:text-[15px]
+              "
+            >
+              Contact Us
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
 
           {/* ── MOBILE MENU BUTTON ── */}
           <button
@@ -714,6 +819,43 @@ const Header = () => {
                   ))}
                 </div>
               )}
+            </div>
+
+            {/* Theme Color Switcher (mobile) */}
+            <div className="mt-1 rounded-xl border border-white/10 bg-white/[0.03] p-3">
+              <div className="mb-2.5 flex items-center justify-between text-xs text-white/80">
+                <span className="flex items-center gap-1.5 font-medium">
+                  <Palette className="h-3.5 w-3.5 text-blue-300" /> Platform Color
+                </span>
+                <input
+                  type="color"
+                  aria-label="Pick custom color"
+                  value={activeTheme.swatch}
+                  onChange={(e) => handleCustomColor(e.target.value)}
+                  className="h-6 w-8 cursor-pointer rounded border-0 bg-transparent p-0"
+                />
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {THEME_PRESETS.map((preset) => {
+                  const isSelected = activeTheme.id === preset.id;
+                  return (
+                    <button
+                      key={preset.id}
+                      type="button"
+                      onClick={() => handleSelectPreset(preset)}
+                      title={preset.name}
+                      className={`flex h-7 w-7 items-center justify-center rounded-full border transition-transform ${
+                        isSelected
+                          ? "scale-110 border-white"
+                          : "border-white/30 opacity-80"
+                      }`}
+                      style={{ backgroundColor: preset.swatch }}
+                    >
+                      {isSelected && <Check className="h-3.5 w-3.5 text-white" />}
+                    </button>
+                  );
+                })}
+              </div>
             </div>
 
             {/* Contact Us (mobile) */}

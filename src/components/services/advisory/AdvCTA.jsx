@@ -33,7 +33,7 @@ const AdvCTA = () => {
               <br className="hidden md:block" />
               {" "}Decisions
             </h2>
-            <p className="text-[15px] text-[#c8d1dc] mb-10 max-w-[500px]">
+            <p className="text-[17px] leading-[1.45] text-[#c8d1dc] mb-10 max-w-[540px]">
               From strategy to execution, our advisory experts are ready to help you build a clearer, smarter and more successful future.
             </p>
 

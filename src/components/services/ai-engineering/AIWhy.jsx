@@ -25,7 +25,7 @@ const AIWhy = () => {
             </span>{" "}
             Value
           </h2>
-          <p className="text-[13px] text-[#c8d1dc] mb-10 max-w-[500px]">
+          <p className="text-[17px] leading-[1.45] text-[#c8d1dc] mb-10 max-w-[540px]">
             Our AI engineering services are designed to solve real business challenges, drive measurable outcomes, and help you stay ahead in an AI-driven world.
           </p>
 

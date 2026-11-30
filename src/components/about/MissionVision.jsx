@@ -74,9 +74,24 @@ const visionCards = [
 
 /* pos = desktop (lg) par tag ki jagah (box ke andar) */
 const tags = [
-  { icon: <IconBulb />, label: "Smart Business", pos: "lg:left-[62%] lg:top-[81px]" },
-  { icon: <IconLink />, label: "Connect Opportunity", pos: "lg:left-[66.4%] lg:top-[142px]" },
-  { icon: <IconUser />, label: "Better Tomorrow", pos: "lg:left-[71.3%] lg:top-[201px]" },
+  {
+    icon: <IconBulb />,
+    label: "Smart Business",
+    desc: "Streamline operations with intelligent, scalable tech.",
+    pos: "lg:left-[54%] lg:top-[34px]",
+  },
+  {
+    icon: <IconLink />,
+    label: "Connect Opportunity",
+    desc: "Bridge teams, data, and workflows seamlessly.",
+    pos: "lg:left-[59%] lg:top-[126px]",
+  },
+  {
+    icon: <IconUser />,
+    label: "Better Tomorrow",
+    desc: "Drive sustainable digital growth for our clients.",
+    pos: "lg:left-[64%] lg:top-[218px]",
+  },
 ];
 
 const Badge = ({ children }) => (
@@ -122,19 +137,19 @@ const MissionVision = () => {
         </div>
 
         {/* ═════════ OUR MISSION ═════════ */}
-        <div className="relative flex flex-col gap-8 overflow-hidden rounded-[24px] bg-[#040c1b] px-6 pb-8 pt-7 lg:h-[331px] lg:px-8">
+        <div className="relative flex flex-col gap-8 overflow-hidden rounded-[24px] bg-[#040c1b] px-6 pb-8 pt-7 lg:min-h-[331px] lg:px-8">
           {/* GLOBE BACKGROUND IMAGE: poore box me (bottom se aligned) */}
           <img
             src={GLOBE_IMAGE}
             alt=""
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 h-full w-full object-cover object-bottom"
+            className="pointer-events-none absolute inset-0 h-full w-full object-cover object-bottom opacity-90 brightness-95"
             onError={(e) => {
               e.currentTarget.style.display = "none";
             }}
           />
           {/* left side halka dark, taaki text saaf padhe (image ke upar) */}
-          <div className="pointer-events-none absolute inset-0 bg-[#040c1b]/45 lg:bg-[linear-gradient(90deg,rgba(4,12,27,0.85)_0%,rgba(4,12,27,0.55)_30%,transparent_58%)]" />
+          <div className="pointer-events-none absolute inset-0 bg-[#040c1b]/35 lg:bg-[linear-gradient(90deg,rgba(4,12,27,0.75)_0%,rgba(4,12,27,0.42)_28%,rgba(4,12,27,0.12)_55%,transparent_100%)]" />
 
           {/* left: badge + text */}
           <div className="relative z-10 flex flex-col items-start">
@@ -150,13 +165,20 @@ const MissionVision = () => {
               lg:contents zaroori hai, warna tags apne wrapper ke hisaab se position hote hain, box ke hisaab se nahi */}
           <div className="relative z-10 flex flex-wrap gap-3 lg:contents">
             {tags.map((t) => (
-              <span
+              <div
                 key={t.label}
-                className={`inline-flex items-center gap-2.5 rounded-[10px] border border-white/10 bg-[#0a1c36]/70 px-4 py-3 text-[15px] leading-6 text-white/90 shadow-[0_8px_24px_rgba(0,0,0,0.35)] backdrop-blur-md lg:absolute lg:z-10 ${t.pos}`}
+                className={`w-full rounded-[10px] border border-white/10 bg-[#0a1c36]/75 px-4 py-3 text-white/90 shadow-[0_8px_24px_rgba(0,0,0,0.35)] backdrop-blur-md sm:w-[calc(50%-6px)] lg:absolute lg:z-10 lg:w-[330px] ${t.pos}`}
               >
-                <span className="h-4 w-4 shrink-0 text-[#cfe2ff]">{t.icon}</span>
-                {t.label}
-              </span>
+                <div className="flex items-center gap-2.5">
+                  <span className="h-4 w-4 shrink-0 text-[#cfe2ff]">{t.icon}</span>
+                  <span className="text-[15px] font-medium leading-6 text-white">
+                    {t.label}
+                  </span>
+                </div>
+                <p className="m-0 mt-1.5 pl-[26px] text-[12px] leading-[1.35] text-white/75">
+                  {t.desc}
+                </p>
+              </div>
             ))}
           </div>
         </div>

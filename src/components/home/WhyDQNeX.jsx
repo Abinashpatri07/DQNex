@@ -25,7 +25,7 @@ const services = [
     ),
     title: "Mobile App Development",
     desc: "Develop intuitive native and cross-platform mobile applications for iOS and Android, with seamless API integration and app store deployment.",
-    pos: "lg:left-[52%] lg:top-[6%]",
+    pos: "lg:left-[60%] lg:top-0",
   },
   {
     icon: (
@@ -223,7 +223,7 @@ const WhyDQNeX = () => {
         className="relative z-20 px-7 sm:px-8 md:px-10 lg:px-12 xl:px-14"
         style={{ paddingBottom: bottomSpace }}
       >
-        <div className="mx-auto mt-16 grid max-w-[940px] grid-cols-1 gap-6 sm:grid-cols-2 lg:relative lg:mt-24 lg:block lg:aspect-[925/1020]">
+        <div className="mx-auto mt-16 grid max-w-[1120px] grid-cols-1 gap-6 sm:grid-cols-2 lg:mt-24 lg:gap-x-48 lg:gap-y-12">
           {services.map((svc, idx) => {
             const isActive = activeCard === svc.title;
             return (
@@ -232,20 +232,24 @@ const WhyDQNeX = () => {
                 ref={(el) => (cardRefs.current[idx] = el)}
                 data-title={svc.title}
                 onPointerEnter={(e) => {
-                  if (e.pointerType !== "touch") setActiveCard(svc.title);
+                  if (e.pointerType === "mouse") setActiveCard(svc.title);
                 }}
                 onPointerLeave={(e) => {
-                  if (e.pointerType !== "touch") {
+                  if (e.pointerType === "mouse") {
                     setActiveCard((prev) => (prev === svc.title ? null : prev));
                   }
                 }}
-                onClick={() =>
-                  setActiveCard((prev) => (prev === svc.title ? null : svc.title))
-                }
-                className={`lg:absolute lg:w-[28%] ${svc.pos}`}
+                onClick={(e) => {
+                  if (e.detail === 0 || window.matchMedia("(max-width: 1023px)").matches) {
+                    setActiveCard(svc.title);
+                  } else {
+                    setActiveCard((prev) => (prev === svc.title ? null : svc.title));
+                  }
+                }}
+                className="h-full"
               >
                 <div
-                  className={`group relative h-full cursor-pointer overflow-hidden rounded-[24px] border p-6 text-left backdrop-blur-xl transition-[border-color,box-shadow,background-image,transform] duration-300 lg:min-h-[250px] ${
+                  className={`group relative h-full min-h-[250px] cursor-pointer overflow-hidden rounded-[24px] border p-6 text-left backdrop-blur-xl transition-[border-color,box-shadow,background-image,transform] duration-300 ${
                     isActive
                       ? "border-[rgba(255,205,110,0.55)] bg-[linear-gradient(145deg,rgba(120,85,25,0.8)_0%,rgba(70,50,20,0.65)_100%)] shadow-[inset_0_1px_0_rgba(255,220,150,0.3),0_0_70px_rgba(255,180,60,0.25)]"
                       : "border-white/[0.12] bg-[linear-gradient(145deg,rgba(255,255,255,0.10)_0%,rgba(255,255,255,0.03)_45%,rgba(255,255,255,0.05)_100%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.22),inset_1px_0_0_rgba(255,255,255,0.08),inset_-1px_0_0_rgba(255,255,255,0.12),0_24px_60px_rgba(0,0,0,0.5)] hover:border-[rgba(255,205,110,0.55)] hover:bg-[linear-gradient(145deg,rgba(120,85,25,0.8)_0%,rgba(70,50,20,0.65)_100%)] hover:shadow-[inset_0_1px_0_rgba(255,220,150,0.3),0_0_70px_rgba(255,180,60,0.25)]"
@@ -268,12 +272,12 @@ const WhyDQNeX = () => {
                     {svc.icon}
                   </div>
 
-                  <h3 className="relative mb-2.5 text-[15px] font-medium leading-snug text-white">
+                  <h3 className="relative mb-2.5 text-[17px] font-medium leading-snug text-white sm:text-[18px]">
                     {svc.title}
                   </h3>
 
                   <p
-                    className={`relative m-0 bg-clip-text text-[13px] leading-relaxed text-transparent ${
+                    className={`relative m-0 bg-clip-text text-[14.5px] leading-relaxed text-transparent sm:text-[15px] ${
                       isActive
                         ? "bg-[linear-gradient(180deg,rgba(255,255,255,0.95),rgba(255,255,255,0.8))]"
                         : "bg-[linear-gradient(180deg,#ffffff_0%,#ffffff_24%,#8b95a9_48%)] group-hover:bg-[linear-gradient(180deg,rgba(255,255,255,0.95),rgba(255,255,255,0.8))]"

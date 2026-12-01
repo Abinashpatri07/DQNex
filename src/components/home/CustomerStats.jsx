@@ -33,12 +33,15 @@ const CustomerStats = () => {
       <div className="mx-auto max-w-[1500px] px-7 sm:px-8 md:px-10 lg:px-12 xl:px-14">
 
         {/* =========================
-            SECTION LABEL
+            SECTION HEADING
         ========================== */}
-        <div className="mb-8 flex justify-center text-center">
-          <span className="text-[13px] font-medium tracking-wide text-blue-300">
-            What Customers Achieve
-          </span>
+        <div className="mb-10 flex justify-center text-center">
+          <h2 className="text-[28px] font-semibold tracking-tight text-white md:text-[36px] lg:text-[40px]">
+            Proven{" "}
+            <span className="bg-gradient-to-r from-blue-500 via-purple-400 to-orange-400 bg-clip-text text-transparent">
+              Client Success
+            </span>
+          </h2>
         </div>
 
         {/* =========================

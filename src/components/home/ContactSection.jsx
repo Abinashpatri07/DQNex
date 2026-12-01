@@ -2,12 +2,11 @@ import React, { useState } from "react";
 import { Loader2, CheckCircle2, AlertCircle } from "lucide-react";
 
 import GlobeHero from "./GlobeHero";
-import newsletterImg from "/src/assets/homesubscribe.png";
+import newsletterImg from "/src/assets/Silver Laptop Showing DQNeX Newsletter.png";
 import { submitContactForm, submitNewsletter } from "../../utils/contactApi";
 
 const ContactSection = ({ showTop = false }) => {
-  // Newsletter globe ka mouse-tilt (degrees)
-  const [tilt, setTilt] = useState({ x: 0, y: 0 });
+  const [termsOpen, setTermsOpen] = useState(false);
 
   // Contact Form state (SMTP Nodemailer Backend)
   const [contactStatus, setContactStatus] = useState("idle");
@@ -179,28 +178,8 @@ const ContactSection = ({ showTop = false }) => {
     }
   };
 
-  const handleMouseMove = (e) => {
-    const rect = e.currentTarget.getBoundingClientRect();
-    const px = (e.clientX - rect.left) / rect.width - 0.5;
-    const py = (e.clientY - rect.top) / rect.height - 0.5;
-    setTilt({ x: px * 28, y: -py * 20 });
-  };
-
-  const resetTilt = () => setTilt({ x: 0, y: 0 });
-
   return (
     <div className="w-full bg-transparent">
-      {/* Newsletter globe float animation */}
-      <style>{`
-        @keyframes globeFloat {
-          0%, 100% { transform: translateY(0) rotateY(-8deg) rotateZ(-1deg); }
-          50%      { transform: translateY(-14px) rotateY(8deg) rotateZ(1deg); }
-        }
-        .globe-float { animation: globeFloat 8s ease-in-out infinite; }
-        @media (prefers-reduced-motion: reduce) {
-          .globe-float { animation: none; }
-        }
-      `}</style>
 
       <section className="w-full max-w-[1500px] mx-auto pt-10 pb-8 px-7 sm:px-8 md:px-10 lg:px-12 xl:px-14 text-white font-sans flex flex-col gap-8">
 
@@ -390,10 +369,17 @@ const ContactSection = ({ showTop = false }) => {
                         htmlFor="terms"
                         className="text-gray-400 text-[10px]"
                       >
-                        Confirm our Term & Conditions{" "}
-                        <span className="font-semibold text-white cursor-pointer hover:underline">
+                        Confirm our Terms &amp; Conditions{" "}
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.preventDefault();
+                            setTermsOpen(true);
+                          }}
+                          className="font-semibold text-white cursor-pointer hover:underline"
+                        >
                           Read More...
-                        </span>
+                        </button>
                       </label>
                     </div>
                     {errors.terms && (
@@ -442,29 +428,18 @@ const ContactSection = ({ showTop = false }) => {
 
         {/* Newsletter */}
         <div
-          onMouseMove={handleMouseMove}
-          onMouseLeave={resetTilt}
-          className="relative w-full overflow-hidden rounded-[30px] border border-[#2a62b0]/50 bg-gradient-to-r from-[#10213c] via-[#0c1a33] to-[#030a18] shadow-2xl md:min-h-[290px]"
+          className="relative w-full overflow-x-clip rounded-[30px] border border-[#2a62b0]/50 bg-gradient-to-r from-[#10213c] via-[#0c1a33] to-[#030a18] shadow-2xl md:min-h-[290px]"
         >
 
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_55%_90%_at_0%_15%,rgba(80,105,140,0.5),transparent_70%)]" />
+          <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-[30px] bg-[radial-gradient(ellipse_55%_90%_at_0%_15%,rgba(80,105,140,0.5),transparent_70%)]" />
 
-          {/* Globe (3D float + mouse tilt) */}
-          <div
-            className="pointer-events-none absolute bottom-0 right-0 h-[140px] opacity-80 mix-blend-screen md:h-[94%] md:opacity-100"
-            style={{ perspective: "1000px" }}
-          >
-            <div className="globe-float h-full" style={{ transformStyle: "preserve-3d" }}>
-              <img
-                src={newsletterImg}
-                alt="Subscribe to DQNeX newsletter"
-                className="h-full w-auto max-w-none will-change-transform"
-                style={{
-                  transform: `rotateY(${tilt.x}deg) rotateX(${tilt.y}deg)`,
-                  transition: "transform 0.2s ease-out",
-                }}
-              />
-            </div>
+          {/* Newsletter Laptop Image (static, pops above top border, flush right inside card) */}
+          <div className="pointer-events-none absolute bottom-0 right-0 z-20 h-[185px] overflow-hidden rounded-br-[30px] md:h-[132%] lg:h-[138%]">
+            <img
+              src={newsletterImg}
+              alt="Subscribe to DQNeX newsletter"
+              className="h-full w-auto max-w-none"
+            />
           </div>
 
           {/* Newsletter Content */}
@@ -526,6 +501,87 @@ const ContactSection = ({ showTop = false }) => {
         </div>
 
       </section>
+
+      {/* Terms & Conditions Modal */}
+      {termsOpen && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm"
+          onClick={() => setTermsOpen(false)}
+        >
+          <div
+            className="relative max-h-[85vh] w-full max-w-[560px] overflow-y-auto rounded-2xl border border-white/15 bg-[#09182d] p-6 text-white shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-start justify-between gap-4 border-b border-white/10 pb-4">
+              <div>
+                <span className="text-[12px] font-medium tracking-wide text-blue-300">
+                  DQNeX Legal
+                </span>
+                <h3 className="mt-1 text-xl font-semibold text-white">
+                  Terms &amp; Conditions
+                </h3>
+              </div>
+              <button
+                type="button"
+                onClick={() => setTermsOpen(false)}
+                aria-label="Close Terms and Conditions"
+                className="flex h-8 w-8 items-center justify-center rounded-full text-white/60 transition-colors hover:bg-white/10 hover:text-white"
+              >
+                ✕
+              </button>
+            </div>
+
+            <div className="mt-4 space-y-3.5 text-xs leading-relaxed text-[#c8d1dc]">
+              <p>
+                <strong className="text-white">1. Purpose of Inquiry:</strong>{" "}
+                Information submitted through this form is used solely by DQNeX
+                to evaluate your project requirements, respond to your inquiry,
+                and provide requested consulting or technical proposals.
+              </p>
+              <p>
+                <strong className="text-white">2. Data Confidentiality:</strong>{" "}
+                We respect your privacy. Your name, email, phone number, and
+                project details are kept strictly confidential and are never
+                sold or shared with unrelated third parties.
+              </p>
+              <p>
+                <strong className="text-white">3. Communication Consent:</strong>{" "}
+                By submitting this form, you consent to DQNeX contacting you via
+                email or phone regarding your inquiry or scheduled consultation.
+              </p>
+              <p>
+                <strong className="text-white">4. Intellectual Property:</strong>{" "}
+                Submitting an inquiry does not transfer any intellectual
+                property rights. Any formal engagement is governed by a mutually
+                signed Statement of Work (SOW) or Master Services Agreement.
+              </p>
+            </div>
+
+            <div className="mt-6 flex justify-end gap-3 border-t border-white/10 pt-4">
+              <button
+                type="button"
+                onClick={() => setTermsOpen(false)}
+                className="rounded-lg border border-white/15 px-4 py-2 text-xs text-white/80 hover:bg-white/5"
+              >
+                Close
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setFormData((prev) => ({ ...prev, terms: true }));
+                  if (errors.terms) {
+                    setErrors((prev) => ({ ...prev, terms: "" }));
+                  }
+                  setTermsOpen(false);
+                }}
+                className="rounded-lg bg-[#4682D3] px-5 py-2 text-xs font-medium text-white hover:bg-[#346bb3]"
+              >
+                Accept &amp; Continue
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

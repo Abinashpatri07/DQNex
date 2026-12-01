@@ -1,11 +1,10 @@
 import React from "react";
+import ourMissionImg from "../../assets/Our Misson.png";
 
 /*
-  GLOBE IMAGE (Our Mission box ka background): apni image yahan rakho -> public/assets/about-globe.png
-  (path badalna ho to neeche GLOBE_IMAGE change karo)
-  Image poore box me cover hoti hai (bottom se aligned). Jab tak image nahi hai, box sirf dark rahega.
+  GLOBE IMAGE (Our Mission box ka background): src/assets/Our Misson.png
 */
-const GLOBE_IMAGE = "/assets/aboutmission.png";
+const GLOBE_IMAGE = ourMissionImg;
 
 /* ── inline SVG icons ── */
 const svg = {
@@ -72,25 +71,22 @@ const visionCards = [
   { icon: <IconTarget />, title: "Drive Long-Term Value", desc: "Build lasting partnerships through trust and results." },
 ];
 
-/* pos = desktop (lg) par tag ki jagah (box ke andar) */
+/* pos = desktop (lg) par tag ki jagah (box ke andar, 3 flags ke paas staggered) */
 const tags = [
   {
     icon: <IconBulb />,
     label: "Smart Business",
-    desc: "Streamline operations with intelligent, scalable tech.",
-    pos: "lg:left-[54%] lg:top-[34px]",
+    pos: "lg:left-[59%] lg:top-[58px]",
   },
   {
     icon: <IconLink />,
     label: "Connect Opportunity",
-    desc: "Bridge teams, data, and workflows seamlessly.",
-    pos: "lg:left-[59%] lg:top-[126px]",
+    pos: "lg:left-[74%] lg:top-[160px]",
   },
   {
     icon: <IconUser />,
     label: "Better Tomorrow",
-    desc: "Drive sustainable digital growth for our clients.",
-    pos: "lg:left-[64%] lg:top-[218px]",
+    pos: "lg:left-[55%] lg:top-[246px]",
   },
 ];
 
@@ -167,17 +163,12 @@ const MissionVision = () => {
             {tags.map((t) => (
               <div
                 key={t.label}
-                className={`w-full rounded-[10px] border border-white/10 bg-[#0a1c36]/75 px-4 py-3 text-white/90 shadow-[0_8px_24px_rgba(0,0,0,0.35)] backdrop-blur-md sm:w-[calc(50%-6px)] lg:absolute lg:z-10 lg:w-[330px] ${t.pos}`}
+                className={`inline-flex items-center gap-2.5 rounded-[8px] border border-white/15 bg-[#0a1c36]/80 px-5 py-2.5 text-white/90 shadow-[0_8px_24px_rgba(0,0,0,0.4)] backdrop-blur-md lg:absolute lg:z-10 ${t.pos}`}
               >
-                <div className="flex items-center gap-2.5">
-                  <span className="h-4 w-4 shrink-0 text-[#cfe2ff]">{t.icon}</span>
-                  <span className="text-[15px] font-medium leading-6 text-white">
-                    {t.label}
-                  </span>
-                </div>
-                <p className="m-0 mt-1.5 pl-[26px] text-[12px] leading-[1.35] text-white/75">
-                  {t.desc}
-                </p>
+                <span className="h-4 w-4 shrink-0 text-[#cfe2ff]">{t.icon}</span>
+                <span className="whitespace-nowrap text-[14.5px] font-medium leading-6 text-white">
+                  {t.label}
+                </span>
               </div>
             ))}
           </div>

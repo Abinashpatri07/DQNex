@@ -233,7 +233,7 @@ const HeroSection = () => {
         </h1>
 
         {/* Description */}
-        <p className="mx-auto mb-10 max-w-[680px] text-[17px] leading-[1.45] text-[#c8d1dc]">
+        <p className="mx-auto mb-10 max-w-[720px] text-[17px] leading-[1.5] text-[#c8d1dc] sm:text-[18px] md:text-[19px]">
           We combine strategy, technology, and design to help businesses solve
           complex challenges and move forward with confidence.
         </p>
@@ -244,7 +244,7 @@ const HeroSection = () => {
             to="/contact#contact-form"
             className="group inline-flex h-[52px] w-full items-center justify-center gap-2.5 rounded-full bg-[#3182e0] px-12 text-[14px] font-medium text-white shadow-[0_4px_20px_rgba(49,130,224,0.35)] transition-all duration-300 hover:scale-[1.02] hover:bg-[#2877d8] hover:shadow-[0_6px_25px_rgba(49,130,224,0.5)] sm:w-auto"
           >
-            <span>Lets Talk</span>
+            <span>Start Your Journey</span>
             <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
           </Link>
         </div>
@@ -336,7 +336,7 @@ const HeroSection = () => {
             </h3>
 
             {/* Tagline */}
-            <p className="mx-auto max-w-[600px] text-[13px] leading-relaxed text-[#c8d1dc] sm:text-[14px]">
+            <p className="mx-auto max-w-[660px] text-[15px] leading-relaxed text-[#c8d1dc] sm:text-[16px] md:text-[17px]">
               {currentSlide.tagline}
             </p>
           </div>

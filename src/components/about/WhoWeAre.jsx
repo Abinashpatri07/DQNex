@@ -1,17 +1,18 @@
 import React from "react";
+import whoWeAreImg from "../../assets/Who We Are.png";
 
 const WhoWeAre = () => {
   return (
     <section className="w-full bg-transparent px-7 py-14 sm:px-8 md:px-10 lg:px-12 lg:py-16 xl:px-14">
-      <div className="mx-auto grid w-full max-w-[1500px] grid-cols-1 items-stretch gap-8 lg:grid-cols-2 lg:gap-10">
+      <div className="mx-auto grid w-full max-w-[1500px] grid-cols-1 items-start gap-8 lg:grid-cols-2 lg:gap-10">
         {/* =====================================================
-            LEFT : IMAGE (right column ki height ke barabar)
+            LEFT : IMAGE (full image visible without top/bottom crop)
         ====================================================== */}
-        <div className="relative h-[320px] w-full overflow-hidden rounded-[14px] bg-[#0d223b] sm:h-[380px] lg:h-auto lg:min-h-[280px]">
+        <div className="w-full overflow-hidden rounded-[14px] bg-[#0d223b]">
           <img
-            src="/assets/aboutoverview.png"
-            alt="DQNeX team"
-            className="absolute inset-0 h-full w-full object-cover"
+            src={whoWeAreImg}
+            alt="Who We Are - DQNeX"
+            className="block h-auto w-full object-contain"
           />
         </div>
 

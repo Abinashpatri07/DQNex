@@ -37,8 +37,12 @@ const testimonials = [
     heading: "A Reliable Partner for Digital Transformation",
     quote:
       "DQNeX has been a valuable technology partner, helping us streamline our processes and explore new opportunities for growth. Their practical approach, commitment to quality, and understanding of business needs make collaboration seamless. We appreciate their responsiveness on delivering solutions that create meaningful business value.",
-    highlight:
-      "valuable technology partner, streamline our processes, new opportunities for growth, commitment to quality, meaningful business value",
+    highlight: [
+      "valuable technology partner",
+      "streamline our processes and explore new opportunities",
+      "commitment to quality, and understanding of business needs make collaboration seamless.",
+      "meaningful business value.",
+    ],
   },
 ];
 
@@ -47,19 +51,21 @@ const clamp = (value, min = 0, max = 1) =>
 
 const NORMAL = {
   from: [113, 130, 151],
-  to: [226, 232, 240],
+  to: [255, 255, 255],
 };
 
 const GOLD = {
   from: [128, 116, 76],
-  to: [226, 190, 110],
+  to: [250, 204, 21],
 };
 
 const getHighlightedWordIndices = (quote, highlight) => {
   const highlightedIndices = new Set();
   if (!quote || !highlight) return highlightedIndices;
 
-  const phrases = quote.includes(highlight)
+  const phrases = Array.isArray(highlight)
+    ? highlight
+    : quote.includes(highlight)
     ? [highlight]
     : highlight
         .split(",")

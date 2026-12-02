@@ -282,8 +282,12 @@ const Blog = () => {
       }
     } catch (err) {
       setNewsStatus("error");
+      const isNetworkErr =
+        !err?.message || err.message.toLowerCase().includes("failed to fetch");
       setNewsMsg(
-        err.message || "Failed to connect to server. Please try again."
+        isNetworkErr
+          ? "Unable to connect to the server. Please make sure the backend is running and try again."
+          : err.message
       );
     }
   };

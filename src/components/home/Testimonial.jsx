@@ -37,12 +37,8 @@ const testimonials = [
     heading: "A Reliable Partner for Digital Transformation",
     quote:
       "DQNeX has been a valuable technology partner, helping us streamline our processes and explore new opportunities for growth. Their practical approach, commitment to quality, and understanding of business needs make collaboration seamless. We appreciate their responsiveness on delivering solutions that create meaningful business value.",
-    highlight: [
-      "valuable technology partner",
-      "streamline our processes and explore new opportunities",
+    highlight:
       "commitment to quality, and understanding of business needs make collaboration seamless.",
-      "meaningful business value.",
-    ],
   },
 ];
 

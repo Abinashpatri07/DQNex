@@ -165,7 +165,7 @@ const WhyDQNeX = () => {
           </span>
         </h2>
 
-        <p className="mx-auto mt-5 max-w-[780px] text-[17px] leading-[1.45] text-[#c8d1dc]">
+        <p className="mx-auto mt-5 max-w-[780px] text-[17px] font-normal leading-[1.45] text-white/90">
           Every business has different goals, processes, and constraints. DQNEX works to understand your requirements and recommend a suitable solution, from a customer-facing website to a custom application or business management system.
         </p>
 

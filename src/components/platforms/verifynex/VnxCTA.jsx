@@ -38,7 +38,7 @@ const VnxCTA = () => {
             </span>
           </h2>
 
-          <p className="m-0 mt-3 max-w-[430px] text-[13.5px] leading-[1.35] text-white/90 md:text-[14.5px]">
+          <p className="m-0 mt-3 max-w-[430px] text-[17px] font-normal leading-[1.45] text-white/90">
             Discover how <span className="font-semibold text-[#5db7ea]">VerifyNeX</span> can streamline
             your background verification process and help you hire with confidence.
           </p>

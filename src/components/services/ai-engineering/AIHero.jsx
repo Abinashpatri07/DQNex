@@ -64,7 +64,7 @@ const AIHero = () => {
               Smarter Tomorrow
             </span>
           </h1>
-          <p className="mx-auto mb-10 max-w-[740px] text-[17px] leading-[1.45] text-[#c8d1dc]">
+          <p className="mx-auto mb-10 max-w-[740px] text-[17px] font-normal leading-[1.45] text-white/90">
             From custom AI development to seamless integration and autonomous agents, we help businesses unlock real value with practical, scalable AI solutions.
           </p>
 
@@ -95,7 +95,7 @@ const AIHero = () => {
             </span>{" "}
             Services
           </h2>
-          <p className="mx-auto mb-16 max-w-[650px] text-[14px] text-[#c8d1dc]">
+          <p className="mx-auto mb-16 max-w-[650px] text-[17px] font-normal leading-[1.45] text-white/90">
             We combine deep technical expertise with real-world business understanding to deliver AI solutions that are secure, scalable, and impactful.
           </p>
 

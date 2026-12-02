@@ -138,7 +138,7 @@ const ErpConnected = () => {
                 Same Number
               </span>
             </h2>
-            <p className="mx-auto mt-2 max-w-[600px] text-[12.5px] text-white/90 md:text-[13px]">
+            <p className="mx-auto mt-2 max-w-[600px] text-[17px] font-normal leading-[1.45] text-white/90">
               One shared order record keeps every team aligned from purchase to dispatch.
             </p>
           </div>

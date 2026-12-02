@@ -30,7 +30,7 @@ const OptCTA = () => {
                 Reliable Tomorrow
               </span>
             </h2>
-            <p className="text-[17px] leading-[1.45] text-[#c8d1dc] mb-10 max-w-[540px]">
+            <p className="text-[17px] font-normal leading-[1.45] text-white/90 mb-10 max-w-[540px]">
               Partner with DQNeX for proactive support, managed services and quality engineering and keep your digital business running at its best.
             </p>
 

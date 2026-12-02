@@ -74,7 +74,7 @@ const PaymentSolutions = () => {
                 Challenges <span className="bg-gradient-to-r from-blue-500 via-purple-400 to-orange-400 bg-clip-text text-transparent">to Growth</span>
               </h2>
 
-              <p className="mb-16 max-w-[320px] text-[12px] leading-[1.6] text-white/90 [text-shadow:0_1px_8px_rgba(5,13,28,0.9)]">
+              <p className="mb-16 max-w-[320px] text-[17px] font-normal leading-[1.45] text-white/90 [text-shadow:0_1px_8px_rgba(5,13,28,0.9)]">
                 We combine strategy, technology, and innovation to build
                 seamless, secure, and future-ready payment solutions.
               </p>

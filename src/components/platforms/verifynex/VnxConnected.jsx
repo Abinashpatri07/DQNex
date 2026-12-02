@@ -102,7 +102,7 @@ const VnxConnected = () => {
           </span>
         </h2>
 
-        <p className="relative z-10 mx-auto mt-3.5 max-w-[620px] text-[17px] leading-[1.45] leading-[1.55] text-white/90 md:text-[13.5px]">
+        <p className="relative z-10 mx-auto mt-3.5 max-w-[620px] text-[17px] font-normal leading-[1.45] text-white/90">
           Bring identity, employment, education, court records, police clearance, and references into
           a controlled, evidence-led workflow built for confident hiring decisions.
         </p>

@@ -117,7 +117,7 @@ const VnxDeploy = () => {
               Not a Long Verification Project
             </h2>
           </div>
-          <p className="m-0 max-w-[520px] text-[13px] leading-[1.35] text-white/90 md:text-[14px] lg:mt-[54px]">
+          <p className="m-0 max-w-[520px] text-[17px] font-normal leading-[1.45] text-white/90 lg:mt-[54px]">
             Get up and running quickly with a guided implementation, so you can start verifying candidates without delays.
           </p>
         </div>

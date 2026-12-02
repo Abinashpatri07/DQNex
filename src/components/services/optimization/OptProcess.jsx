@@ -89,7 +89,7 @@ const OptProcess = () => {
                 Measurable Results
               </span>
             </h2>
-            <p className="text-[14px] text-[#c8d1dc]">
+            <p className="text-[17px] font-normal leading-[1.45] text-white/90">
               Helping businesses across industries achieve greater reliability, better performance and long-term value
             </p>
           </div>

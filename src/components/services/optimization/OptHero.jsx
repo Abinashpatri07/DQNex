@@ -57,7 +57,7 @@ const OptHero = () => {
               Stronger Tomorrow
             </span>
           </h1>
-          <p className="mx-auto mb-10 max-w-[740px] text-[17px] leading-[1.45] text-[#c8d1dc]">
+          <p className="mx-auto mb-10 max-w-[740px] text-[17px] font-normal leading-[1.45] text-white/90">
             Keep your digital products reliable, secure and high performing with proactive support, managed services and quality assurance.
           </p>
 
@@ -89,7 +89,7 @@ const OptHero = () => {
             <br className="hidden md:block" />
             Capabilities
           </h2>
-          <p className="mx-auto mb-16 max-w-[700px] text-[14px] text-[#c8d1dc]">
+          <p className="mx-auto mb-16 max-w-[700px] text-[17px] font-normal leading-[1.45] text-white/90">
             We help businesses ensure performance, reliability and continuous improvement across their digital environments with proactive support, managed services and quality engineering.
           </p>
 

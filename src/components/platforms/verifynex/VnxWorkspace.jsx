@@ -80,7 +80,7 @@ const VnxWorkspace = () => {
           </span>
         </h2>
 
-        <p className="relative z-10 mx-auto mt-3 max-w-[640px] text-[17px] leading-[1.45] leading-[1.25] text-white/90 md:text-[14px]">
+        <p className="relative z-10 mx-auto mt-3 max-w-[640px] text-[17px] font-normal leading-[1.45] text-white/90">
           Standardise how checks are initiated, monitor progress as it happens, keep evidence
           organised, and give reviewers the context they need to act confidently.
         </p>

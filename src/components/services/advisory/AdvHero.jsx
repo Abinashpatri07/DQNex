@@ -65,7 +65,7 @@ const AdvHero = () => {
             </span>
           </h1>
 
-          <p className="mx-auto mb-10 max-w-[760px] text-[17px] leading-[1.45] text-[#c8d1dc]">
+          <p className="mx-auto mb-10 max-w-[760px] text-[17px] font-normal leading-[1.45] text-white/90">
             We help leaders align product, people, process and technology to create clearer decisions, stronger delivery and measurable business outcomes.
           </p>
 
@@ -99,7 +99,7 @@ const AdvHero = () => {
             Capabilities
           </h2>
 
-          <p className="mx-auto mb-16 max-w-[650px] text-center text-[13px] text-[#c8d1dc]">
+          <p className="mx-auto mb-16 max-w-[650px] text-center text-[17px] font-normal leading-[1.45] text-white/90">
             We combine industry expertise and practical frameworks to help you make the right technology decisions and turn them into real business outcomes.
           </p>
 

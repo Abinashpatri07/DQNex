@@ -161,7 +161,7 @@ const ErpCompare = () => {
                 CORRNeX?
               </span>
             </h2>
-            <p className="mx-auto mt-2 max-w-[760px] text-[12.5px] leading-relaxed text-white/90 md:text-[13px]">
+            <p className="mx-auto mt-2 max-w-[760px] text-[17px] font-normal leading-[1.45] text-white/90">
               See the difference between disconnected operations and one connected manufacturing platform.
             </p>
           </div>

@@ -233,7 +233,7 @@ const HeroSection = () => {
         </h1>
 
         {/* Description */}
-        <p className="mx-auto mb-10 max-w-[720px] text-[17px] leading-[1.5] text-[#c8d1dc] sm:text-[18px] md:text-[19px]">
+        <p className="mx-auto mb-10 max-w-[720px] text-[17px] font-normal leading-[1.45] text-white/90">
           We combine strategy, technology, and design to help businesses solve
           complex challenges and move forward with confidence.
         </p>
@@ -336,7 +336,7 @@ const HeroSection = () => {
             </h3>
 
             {/* Tagline */}
-            <p className="mx-auto max-w-[660px] text-[15px] leading-relaxed text-[#c8d1dc] sm:text-[16px] md:text-[17px]">
+            <p className="mx-auto max-w-[660px] text-[17px] font-normal leading-[1.45] text-white/90">
               {currentSlide.tagline}
             </p>
           </div>

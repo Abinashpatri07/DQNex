@@ -108,7 +108,7 @@ const MissionVision = () => {
           {/* left: badge + text */}
           <div className="relative z-10 flex flex-col items-start">
             <Badge>Our Vision</Badge>
-            <p className="m-0 mt-10 max-w-[440px] text-[17px] leading-[1.25] text-white/90">
+            <p className="m-0 mt-10 max-w-[440px] text-[17px] font-normal leading-[1.45] text-white/90">
               To be a trusted global partner in IT consulting and back-office
               services, recognized for operational excellence, trusted
               partnerships, and sustained value creation for our clients.
@@ -150,7 +150,7 @@ const MissionVision = () => {
           {/* left: badge + text */}
           <div className="relative z-10 flex flex-col items-start">
             <Badge>Our Mission</Badge>
-            <p className="m-0 mt-10 max-w-[450px] text-[17px] leading-[1.25] text-white/90">
+            <p className="m-0 mt-10 max-w-[450px] text-[17px] font-normal leading-[1.45] text-white/90">
               To deliver reliable, secure, and scalable IT and operational
               solutions that help our clients optimize performance and achieve
               sustainable growth.

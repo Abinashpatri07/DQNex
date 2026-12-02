@@ -80,7 +80,7 @@ const AIProcess = () => {
                 in Numbers
               </span>
             </h2>
-            <p className="text-[13px] text-[#c8d1dc]">
+            <p className="text-[17px] font-normal leading-[1.45] text-white/90">
               Helping businesses across industries achieve measurable results with AI
             </p>
           </div>

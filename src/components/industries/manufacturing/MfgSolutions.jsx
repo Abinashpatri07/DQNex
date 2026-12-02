@@ -75,7 +75,7 @@ const MfgSolutions = () => {
                 <span className="bg-gradient-to-r from-blue-500 via-purple-400 to-orange-400 bg-clip-text text-transparent">Smart Growth</span>
               </h2>
 
-              <p className="mb-8 max-w-[380px] text-[12px] leading-[1.6] text-white/90 [text-shadow:0_1px_8px_rgba(5,13,28,0.9)]">
+              <p className="mb-8 max-w-[380px] text-[17px] font-normal leading-[1.45] text-white/90 [text-shadow:0_1px_8px_rgba(5,13,28,0.9)]">
                 Our end-to-end manufacturing solutions help you automate
                 processes, gain real-time visibility and build a more agile,
                 resilient and future-ready operation.

@@ -43,7 +43,7 @@ const EngWhy = () => {
               Real-World Growth
             </span>
           </h2>
-          <p className="text-[17px] leading-[1.45] text-[#c8d1dc] mb-10 max-w-[580px]">
+          <p className="text-[17px] font-normal leading-[1.45] text-white/90 mb-10 max-w-[580px]">
             We combine product thinking, modern engineering and scalable architecture to build digital solutions that perform today and evolve with your business.
           </p>
 

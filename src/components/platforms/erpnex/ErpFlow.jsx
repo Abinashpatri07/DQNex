@@ -95,7 +95,7 @@ const ErpFlow = () => {
           </span>
         </h2>
 
-        <p className="mx-auto mt-3 max-w-[640px] text-[17px] leading-[1.45] leading-relaxed text-white/90 md:text-[14px]">
+        <p className="mx-auto mt-3 max-w-[640px] text-[17px] font-normal leading-[1.45] text-white/90">
           CORRNeX connects every stage of your manufacturing process, giving you complete control and real-time insights.
         </p>
 

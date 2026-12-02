@@ -36,7 +36,7 @@ const ErpCTA = () => {
               </span>
             </h2>
 
-            <p className="mt-5 max-w-[470px] text-[12.5px] leading-[1.55] text-white/90">
+            <p className="mt-5 max-w-[470px] text-[17px] font-normal leading-[1.45] text-white/90">
               Get your processes, data and team on one platform with a faster,
               simpler and proven ERP implementation method designed for
               manufacturing.

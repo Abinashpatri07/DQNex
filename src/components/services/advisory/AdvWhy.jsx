@@ -25,7 +25,7 @@ const AdvWhy = () => {
             </span>
           </h2>
 
-          <p className="text-[17px] leading-[1.45] text-[#c8d1dc] mb-10 max-w-[580px]">
+          <p className="text-[17px] font-normal leading-[1.45] text-white/90 mb-10 max-w-[580px]">
             We turn complex business challenges into clear strategies and actionable plans, helping you move from ideas to measurable impact.
           </p>
 

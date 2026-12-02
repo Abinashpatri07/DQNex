@@ -238,7 +238,7 @@ const Testimonial = () => {
             </span>
           </h2>
 
-          <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-slate-400 sm:mt-4 sm:leading-7 md:text-base">
+          <p className="mx-auto mt-3 max-w-2xl text-[17px] font-normal leading-[1.45] text-white/90 sm:mt-4">
             Real partnerships. Meaningful outcomes. Lasting business impact.
           </p>
         </div>

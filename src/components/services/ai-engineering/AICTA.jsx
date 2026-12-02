@@ -32,7 +32,7 @@ const AICTA = () => {
             {" "}
             Together.
           </h2>
-          <p className="text-[17px] leading-[1.45] text-[#c8d1dc] mb-10 max-w-[520px]">
+          <p className="text-[17px] font-normal leading-[1.45] text-white/90 mb-10 max-w-[520px]">
             From idea to execution, our team is ready to help you design, build and scale AI solutions for your business.
           </p>
 

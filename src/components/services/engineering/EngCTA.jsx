@@ -34,7 +34,7 @@ const EngCTA = () => {
                 Digital Solution
               </span>
             </h2>
-            <p className="text-[17px] leading-[1.45] text-[#c8d1dc] mb-10 max-w-[540px]">
+            <p className="text-[17px] font-normal leading-[1.45] text-white/90 mb-10 max-w-[540px]">
               From concept to launch, our engineering team is ready to help you design, build and scale digital products for your business.
             </p>
 
